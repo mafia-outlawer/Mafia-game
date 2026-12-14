@@ -1,0 +1,18 @@
+{
+  "name": "MAFIA — Arizona Sunset",
+  "short_name": "MAFIA",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120722",
+  "theme_color": "#2b1042",
+  "icons": [
+    {
+      "src": "icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
